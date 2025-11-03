@@ -1,0 +1,5 @@
+[org.gnome.Ptyxis]
+enable-a11y=true
+
+[org.gnome.Ptyxis.Profile]
+palette='Ubuntu'
